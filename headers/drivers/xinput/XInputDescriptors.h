@@ -68,7 +68,7 @@ typedef enum {
 static const uint8_t xinput_string_language[]    = { 0x09, 0x04 };
 static const uint8_t xinput_string_serial[] = { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 };
 static const uint8_t xinput_string_manfacturer[] = "\xa9Microsoft Corporation";
-static const uint8_t xinput_string_product[]     = "Controller";
+static const uint8_t xinput_string_product[]     = "Xbox Series X|S Controller";
 static uint8_t xinput_string_version[]     = "08FEC93"; // Serial that is overridden by Pico ID
 static const uint8_t xinput_string_xsm3[]        = "Xbox Security Method 3, Version 1.00, \xa9 2005 Microsoft Corporation. All rights reserved.";
 
@@ -104,7 +104,7 @@ static const uint8_t xinput_device_descriptor[] =
     0xFF,          // bDeviceProtocol
     0x40,          // bMaxPacketSize0 64
     0x5E, 0x04, // idVendor 0x045E
-    0x8E, 0x02, // idProduct 0x028E
+    0x12, 0x0B, // idProduct 0x0B12
     0x14, 0x01, // bcdDevice 2.14
     0x01,       // iManufacturer (String Index)
     0x02,       // iProduct (String Index)
